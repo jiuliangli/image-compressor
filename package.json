@@ -1,0 +1,36 @@
+{
+  "name": "@caixm/image-compressor-mcp",
+  "version": "1.0.4",
+  "description": "图片压缩 MCP 服务 - 自动压缩 Git 仓库中更改的图片或扫描静态资源目录",
+  "main": "mcp-server.js",
+  "bin": "mcp-server.js",
+  "scripts": {
+    "start": "node mcp-server.js",
+    "postinstall": "node -e \"console.log('✅ Dependencies installed successfully')\""
+  },
+  "keywords": [
+    "mcp",
+    "image",
+    "compressor",
+    "tinify",
+    "png",
+    "jpg",
+    "jpeg",
+    "git"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod-to-json-schema": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "mcp-server.js",
+    "README.md",
+    "INSTALL.md",
+    "package.json"
+  ]
+}
